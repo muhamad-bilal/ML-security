@@ -1,0 +1,10 @@
+torch>=1.13.0
+torchvision>=0.14.0
+# CLIP: install with: pip install git+https://github.com/openai/CLIP.git
+scikit-learn>=1.0
+scipy>=1.7
+matplotlib>=3.5
+numpy>=1.21
+ftfy
+regex
+tqdm
